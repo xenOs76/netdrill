@@ -1,5 +1,23 @@
 # Netdrill
 
+## Unreleased
+
+### Feat
+
+- Configure and cryptographically verify the signed OS76 Alpine APK repository
+  (`https://repo.os76.xyz/apk/`, RSA-4096 + FIPS 204 ML-DSA-87) via a
+  bind-mounted `scripts/setup-os76-apk-repo.sh` helper
+- Install `https-wrench` and `aws-probe` directly via `apk add --no-cache` and
+  drop the GitHub Releases `fetcher` stage from `Dockerfile`
+
+### Chore
+
+- Bump Alpine base image to `3.25.0` pinned digest
+- Remove redundant `https-wrench` and `aws-probe` completion `eval`s from
+  `config/bashrc_local` (now auto-loaded from `/etc/bash_completion.d/`)
+- Clear Hadolint `DL3025` (`HEALTHCHECK CMD ["/bin/true"]`) and `DL3067`
+  warnings in `Dockerfile`
+
 ## v0.2.3 (2026-11-28)
 
 ### Feat
