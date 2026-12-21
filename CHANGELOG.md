@@ -1,5 +1,11 @@
 # Netdrill
 
+## v0.3.1 (2026-12-21)
+
+### Fix
+
+- update Alpine base image to 3.25.1
+
 ## v0.3.0 (2026-12-13)
 
 ### Feat
